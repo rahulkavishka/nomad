@@ -2,6 +2,12 @@
 
 **Nomad** is a comprehensive, all-in-one Android travel planning application built with Java and Android Jetpack. It empowers users to manage trips, create day-to-day itineraries, track expenses, manage packing checklists, monitor real-time weather forecasts, explore popular travel destinations, and interact with an AI-powered travel assistant named **"Nora"**.
 
+<p float="left">
+  <img src="https://res.cloudinary.com/dagj9begy/image/upload/f_auto,q_auto/v1766152362/no1_c6ipom.png" width="600" />
+  <img src="https://res.cloudinary.com/dagj9begy/image/upload/f_auto,q_auto/v1766152367/no2_bjcwmu.png" width="600" />
+  <img src="https://res.cloudinary.com/dagj9begy/image/upload/f_auto,q_auto/v1766152369/no3_eg9pcy.png" width="600" />
+</p>
+
 ---
 
 ## 🌟 Core Features
