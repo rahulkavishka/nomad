@@ -1,0 +1,13 @@
+<resources>
+    <style name="MyCustomTabTextAppearance" parent="TextAppearance.AppCompat.Button">
+        <item name="android:textSize">14.5sp</item>
+    </style>
+
+    <style name="BottomNavigationStyle" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="itemIconTint">@color/bottom_nav_color</item>
+        <item name="itemTextColor">@color/bottom_nav_color</item>
+        <item name="itemBackground">@android:color/transparent</item>
+        <item name="elevation">16dp</item>
+    </style>
+
+</resources>

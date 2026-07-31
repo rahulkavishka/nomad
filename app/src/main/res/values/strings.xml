@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">Nomad</string>
+
+    <string-array name="expense_types">
+        <item>Accommodation</item>
+        <item>Transport</item>
+        <item>Food</item>
+        <item>Activities</item>
+    </string-array>
+
+    <string-array name="packing_categories">
+        <item>Documents</item>
+        <item>Clothing</item>
+        <item>Electronics</item>
+        <item>Health</item>
+        <item>Other</item>
+    </string-array>
+
+    <!-- Navigation -->
+    <string name="home">Home</string>
+    <string name="explore">Explore</string>
+    <string name="stats">Stats</string>
+    <string name="profile">Profile</string>
+
+    <!-- Home Screen -->
+    <string name="my_trips">My Trips</string>
+    <string name="plan_your_next_adventure">Plan your next adventure</string>
+    <string name="total_trips">Total Trips</string>
+    <string name="upcoming">Upcoming</string>
+    <string name="total_spent">Total Spent</string>
+    <string name="all_trips">All Trips</string>
+    <string name="add_trip">Add Trip</string>
+
+    <!-- Add Trip Screen -->
+    <string name="plan_new_trip">Plan New Trip</string>
+    <string name="destination">Destination</string>
+    <string name="where_are_you_going">Where are you going?</string>
+    <string name="start_date">Start Date</string>
+    <string name="end_date">End Date</string>
+    <string name="budget_usd">Budget (USD)</string>
+    <string name="enter_your_budget">Enter your budget</string>
+    <string name="trip_type">Trip Type</string>
+    <string name="solo">Solo</string>
+    <string name="couple">Couple</string>
+    <string name="family">Family</string>
+    <string name="friends">Friends</string>
+    <string name="business">Business</string>
+    <string name="group">Group</string>
+    <string name="notes_optional">Notes (Optional)</string>
+    <string name="add_any_notes">Add any notes here...</string>
+    <string name="save_trip">Save Trip</string>
+
+    <!-- Trip Details -->
+    <string name="budget">Budget</string>
+    <string name="spent">Spent</string>
+    <string name="date_format">MM/dd/yyyy</string>
+
+    <!-- Messages -->
+    <string name="trip_added_successfully">Trip added successfully!</string>
+    <string name="please_fill_all_fields">Please fill all required fields</string>
+    <string name="invalid_date">Invalid date format</string>
+    <string name="error_occurred">An error occurred</string>
+
+    <string name="explore_destinations">Explore Destinations</string>
+    <string name="search_destinations">Search destinations...</string>
+    <string name="popular_destinations">Popular Destinations</string>
+    <string name="all">All</string>
+    <string name="beach">Beach</string>
+    <string name="historical">Historical</string>
+    <string name="nature">Nature</string>
+    <string name="culture">Culture</string>
+</resources>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="app_background">#F8F9FA</color>
+    <color name="tab_background">#F8F9FA</color>
+    <color name="tab_ripple_blue">#1A143975</color>
+    <color name="colorDialogSave">#8A2BE2</color>
+    <color name="colorDialogCancel">#616161</color>
+
+    <color name="myAppBlue">#007BFF</color>
+    <color name="myAppBlueDark">#005CB2</color>
+    <color name="myAppWhite">#FFFFFFFF</color>
+    <color name="dark_blue">#00008B</color>
+    <color name="myAppBlueLight">#EEF7FF</color>
+
+    <!-- Primary Colors -->
+    <color name="teal_primary">#1ABC9C</color>
+    <color name="teal_dark">#16A085</color>
+    <color name="blue_primary">#3498DB</color>
+    <color name="blue_dark">#2980B9</color>
+    <color name="purple_primary">#A855F7</color>
+    <color name="pink_primary">#EC4899</color>
+    <color name="orange_primary">#F97316</color>
+
+    <!-- Status Colors -->
+    <color name="status_upcoming">#2ECC71</color>
+    <color name="status_planning">#3498DB</color>
+    <color name="status_completed">#95A5A6</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#2C3E50</color>
+    <color name="text_secondary">#7F8C8D</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Background Colors -->
+    <color name="background_gray">#ECF0F1</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <color name="chip_background_selected">#3498DB</color>
+    <color name="chip_background_unselected">#E8F4F8</color>
+    <color name="chip_text_selected">#FFFFFF</color>
+    <color name="chip_text_unselected">#3498DB</color>
+
+    <!-- Accent Colors -->
+    <color name="orange_accent">#E67E22</color>
+    <color name="red_accent">#E74C3C</color>
+    <color name="red_favorite">#FF0000</color>
+
+    <color name="orange_gradient_start">#FF6B35</color>
+    <color name="orange_gradient_end">#F7931E</color>
+
+    <color name="background_light">#FFF5F0</color>
+
+    <!-- Category Colors -->
+    <color name="accommodation_color">#4A90E2</color>
+    <color name="transport_color">#9B59B6</color>
+    <color name="food_color">#FF6B35</color>
+    <color name="activities_color">#2ECC71</color>
+
+    <!-- UI Element Colors -->
+    <color name="icon_tint">#FF6B35</color>
+    <color name="divider_color">#E0E0E0</color>
+    <color name="progress_background">#E8E8E8</color>
+
+    <!-- Bottom Navigation -->
+    <color name="nav_selected">#4A90E2</color>
+    <color name="nav_unselected">#95A5A6</color>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Main bubble with gradient -->
+    <item android:right="12dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="8dp" />
+
+            <gradient
+                android:type="linear"
+                android:angle="0"
+                android:startColor="#009688"
+                android:endColor="#007BFF" />
+        </shape>
+    </item>
+
+    <!-- Tail with same gradient -->
+    <item
+        android:width="12dp"
+        android:height="12dp"
+        android:gravity="bottom|right"
+        android:bottom="-6dp"
+        android:right="6dp">
+
+        <rotate
+            android:fromDegrees="45"
+            android:pivotX="50%"
+            android:pivotY="50%">
+            <shape android:shape="rectangle">
+
+                <gradient
+                    android:type="linear"
+                    android:angle="0"
+                    android:startColor="#007BFF"
+                    android:endColor="#007BFF" />
+
+            </shape>
+        </rotate>
+
+    </item>
+
+</layer-list>

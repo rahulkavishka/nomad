@@ -1,0 +1,52 @@
+# Built application files
+*.apk
+*.aar
+*.aab
+*.ap_
+
+# Files for the ART/DALVIK VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+/build/
+app/build/
+*/build/
+.gradle/
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Android Studio / IntelliJ project files
+*.iml
+.idea/
+*.iws
+*.ipr
+out/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Local configuration and secret files
+local.properties
+**/local.properties
+google-services.json
+**/google-services.json
+.env
+*.env
+
+# Keystore & Signing files
+*.jks
+*.keystore
+*.p12
+
+# Log files
+*.log
+
+# Editor directories
+.vscode/

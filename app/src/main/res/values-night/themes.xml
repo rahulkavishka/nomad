@@ -1,0 +1,55 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.TravelPlannerApp" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/app_background</item>
+
+        <item name="colorPrimary">@color/myAppBlue</item>
+        <item name="colorOnPrimary">@color/myAppWhite</item>
+
+        <item name="colorPrimaryContainer">@color/myAppBlueLight</item>
+
+        <item name="colorOnPrimaryContainer">@color/myAppBlueDark</item>
+
+        <item name="colorSecondary">@color/myAppBlue</item>
+        <item name="colorOnSecondary">@color/myAppWhite</item>
+
+        <item name="android:statusBarColor">@color/app_background</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="M">true</item>
+
+    </style>
+
+    <style name="App.Spinner.Style" parent="Widget.AppCompat.Spinner">
+        <item name="android:popupBackground">@color/myAppBlueLight</item>
+    </style>
+
+    <style name="Theme.Nomad.ChatDialog" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/app_background</item>
+
+        <item name="android:windowLightStatusBar" tools:targetApi="M">true</item>
+
+        <item name="colorPrimary">@color/myAppBlue</item>
+        <item name="colorOnPrimary">@color/myAppWhite</item>
+    </style>
+
+    <style name="Fab.Circle" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="TripTypeButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="strokeColor">@color/blue_primary</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="App.BottomNavigationView.NoIndicator" parent="">
+    </style>
+
+    <style name="ShapeAppearance.App.RoundedCorners" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+</resources>
